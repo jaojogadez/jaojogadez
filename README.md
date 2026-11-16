@@ -49,7 +49,7 @@ Sou **Desenvolvedor Web especializado em Frontend Moderno** com foco em experiê
 ## 🛠️ Stack Técnico
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,php,mysql,git,github,python,figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,php,vue,git,github,figma" />
 </p>
 
 ### Frontend
@@ -59,7 +59,7 @@ Sou **Desenvolvedor Web especializado em Frontend Moderno** com foco em experiê
 
 ### Noções de Backend & Database
 - **Node.js** — Servidores, APIs REST
-- **PHP** — Backend moderno, MVC
+- **PHP** — Backend moderno
 - **MySQL** — Design relacional, otimização de queries
 
 ### Ferramentas
