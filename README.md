@@ -1,160 +1,54 @@
+<h1 align="center">João Pedro de Oliveira</h1>
+<p align="center"><strong>Desenvolvedor Web | Ciência da Computação — UNIMAR</strong></p>
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00CFFF&height=120&section=header"/>
+  <a href="https://www.linkedin.com/in/jaocodadez/">LinkedIn</a> ·
+  <a href="https://ivasites.com.br/">IVA — Sites Profissionais</a> ·
+  <a href="https://www.instagram.com/ivasites/">Instagram IVA</a>
 </p>
 
-<h1 align="center">👋 João Pedro de Oliveira</h1>
+## Sobre mim
+
+Sou estudante de Ciência da Computação em Marília/SP e desenvolvedor web com experiência em projetos acadêmicos, hackathons e sites para negócios. Tenho foco em frontend e estou aprofundando meus conhecimentos em backend com PHP, Laravel e APIs REST.
+
+- Participante do DevMenthors, com experiência em colaboração e desenvolvimento de sistemas.
+- Desenvolvo sites profissionais pela IVA — Inovação que Vira Ação.
+- Busco oportunidades de estágio e desenvolvimento júnior.
+
+## Tecnologias
+
+| Área | Tecnologias |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, Vue.js |
+| Backend e dados | PHP, Laravel, MySQL, SQLite, Python |
+| Fundamentos | C, POO, estruturas de dados |
+| Ferramentas | Git, GitHub, Figma, VS Code, Vercel |
+
+## Projetos em destaque
+
+| Projeto | Descrição | Links |
+| --- | --- | --- |
+| Sisfrete | Dashboard de análise de fretes desenvolvido em equipe no hackathon Unimar Tech Summit 2026 — 1º lugar. Frontend com dados simulados; cliente Python separado. | [Frontend](https://github.com/jaojogadez/sisfrete-frontend) · [Backend](https://github.com/jaojogadez/sisfrete-backend) · [Demo](https://jaojogadez.github.io/sisfrete-frontend/) |
+| Museu Paleontológico | Projeto colaborativo de gestão de acervo. Minha atuação envolve o frontend do painel do curador em Vue. | [Código](https://github.com/jaojogadez/museu) |
+| Controle de Gastos | CRUD com Laravel, Blade e SQLite, aplicando migrations, controllers e validação. | [Código](https://github.com/jaojogadez/crud_laravel) |
+| BLHM Care | Protótipo acadêmico de gestão de banco de leite humano com JavaScript e localStorage. | [Código](https://github.com/jaojogadez/banco-de-leite) · [Demo](https://banco-de-leite.vercel.app/) |
+| ONG GARRA | Site institucional responsivo para divulgação, adoção de animais e doações. | [Código](https://github.com/jaojogadez/garramarilia) · [Site](https://garramarilia.vercel.app/) |
+| Rotine Master | Sistema de organização pessoal em planejamento, com arquitetura proposta de API REST Laravel e frontend Vue. | [Repositório](https://github.com/jaojogadez/rotine-master) |
+
+## Aprendizado contínuo
+
+Atualmente, estudo arquitetura de APIs REST, modelagem de bancos de dados, testes automatizados e boas práticas de engenharia de software.
+
+Meus exercícios acadêmicos estão em [faculdade](https://github.com/jaojogadez/faculdade) e [poo-php](https://github.com/jaojogadez/poo-php).
+
+## Atividade no GitHub
 
 <p align="center">
-  Desenvolvedor Web Full-Stack • Estudante BCC • Foco atual em Frontend Moderno
+  <img alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=jaojogadez&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" />
 </p>
-
 <p align="center">
-  <a href="https://www.instagram.com/devjoaopedro/">
-    <img src="https://img.shields.io/badge/Instagram-FF006E?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/jaocodadez/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/people/Devjoaopedro/61567355956956/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-  <a href="mailto:contato.dev.joaopedro@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://wa.me/5514933009075">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 🚀 Sobre mim
-
-Sou **Desenvolvedor Web especializado em Frontend Moderno** com foco em experiências digitais premium e funcionais. Estudante de **Ciência da Computação (BCC)** com formação técnica pelo SENAI, combinando conhecimento acadêmico com prática profissional.
-
-**Minha paixão:** Criar interfaces intuitivas, responsivas e de alto desempenho que resolvem problemas reais.
-
-### 💼 Experiência Profissional
-- **DORI Alimentos** — Operador de Processos de Produção (atual)
-- **Desenvolvedor Autônomo** — Criação de sites e aplicações web 
-
-### 🎓 Formação Acadêmica
-- 🎓 Bacharelado em Ciência da Computação (BCC) — UNIMAR (2º Termo em andamento)
-- 🏭 Formação Técnica — SENAI (Operador de Processos na Indústria Alimentícia - relacionado ao emprego atual)
-- 📘 HTML5 e CSS3 — Curso em Vídeo
-- 📘 Administração — MicroPro
-
----
-
-## 🛠️ Stack Técnico
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,php,vue,git,github,figma" />
-</p>
-
-### Frontend
-- **HTML5** — Semântica e acessibilidade (BEM)
-- **CSS3** — Layouts responsivos, animações, glassmorphism
-- **JavaScript (ES6+)** — DOM manipulation, APIs, módulos
-
-### Noções de Backend & Database
-- **Node.js** — Servidores, APIs REST
-- **PHP** — Backend moderno
-- **MySQL** — Design relacional, otimização de queries
-
-### Ferramentas
-- **Git/GitHub** — Versionamento e colaboração
-- **Figma** — Design de interfaces
-- **VS Code** — Editor principal
-  
----
-
-## 🎯 Principais Projetos
-
-### 1. **ONG GARRA — Resgate de Animais**
-**Site institucional real com foco em conversão e doações**
-
-🔗 **[garramarilia.vercel.app](https://garramarilia.vercel.app)**
-
-#### Funcionalidades:
-- ✅ Design responsivo e moderno (mobile-first)
-- ✅ Seção de voluntariado com formulário integrado
-- ✅ Sistema de transparência financeira com gráficos CSS
-- ✅ Catálogo de animais para adoção
-- ✅ Integração PIX para doações
-- ✅ SEO otimizado para Google
-- ✅ Performance Lighthouse 95+
-
-#### Tecnologias:
-- HTML5 semântico
-- CSS3 (gradientes, animações, glassmorphism)
-- JavaScript vanilla (modal, animações)
-- Integração WhatsApp
-- Vercel Deploy
-
----
-
-## 🎨 Habilidades de Design
-
-- **UI/UX** — Design focado em conversão e UX
-- **Responsividade** — Mobile-first, adaptação fluida
-- **Animações** — Microinterações profissionais
-- **Performance** — Otimização CSS/JS
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devjoaopedro&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devjoaopedro&layout=compact&theme=radical&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=devjoaopedro&bg_color=1a1b27&color=6e93b5&line=00CFFF&point=6e93b5&area=true&hide_border=true" width="100%" />
+  <img alt="Gráfico de contribuições" src="https://github-readme-activity-graph.vercel.app/graph?username=jaojogadez&amp;theme=github-compact&amp;hide_border=true" />
 </p>
 
 ---
 
-## 💡 O que estou aprendendo
-
-- 🔥 **Vue.js** — Componentes, hooks, state management
-- 🎯 **Laravel** — Framework backend de PHP
----
-
-## 📈 Métodos e Metodologias
-
-- **BEM** — CSS modular e escalável
-- **Mobile-First** — Design responsivo desde o início
-- **Performance First** — Otimização de assets
-- **Accessibility** — Acessibilidade por padrão
-- **Clean Code** — Código legível e bem estruturado
-
----
-
-## 📞 Vamos conectar?
-
-- 📧 **Email:** contato.dev.joaopedro@gmail.com
-- 💬 **WhatsApp:** +55 14 92000-6654
-- 🔗 **LinkedIn:** [/in/jaocodadez](https://www.linkedin.com/in/jaocodadez/)
-- 📸 **Instagram:** [@devjoaopedro](https://www.instagram.com/devjoaopedro/)
-- 👥 **Facebook:** [Devjoaopedro](https://www.facebook.com/people/Devjoaopedro/61567355956956/)
-
----
-
-## 🎯 Metas Profissionais
-
-- 🎓 Conclusão da formação BCC
-- 🚀 Desenvolvimento de SaaS próprio
-- 🌍 Expansão para clientes 
-- 💼 Posição Júnior em Empresa tech
-
----
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00CFFF&height=120&section=footer"/>
-</p>
-
-<p align="center">
-  <strong>Desenvolvendo o futuro, um pixel por vez. ✨</strong>
-</p>
+<p align="center">Construindo soluções reais e evoluindo a cada projeto.</p>
